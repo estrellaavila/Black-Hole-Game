@@ -1,6 +1,6 @@
 # Black Hole Game
 
-A turn-based, human-versus-computer console game implemented in MIPS Assembly for the MARS simulator. Originally developed as a CS 2340 term project at The University of Texas at Dallas.
+A turn-based, human-versus-computer console game implemented in MIPS Assembly for the MARS simulator.
 
 ## Features
 
