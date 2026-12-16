@@ -44,7 +44,6 @@ Each participant places the numbers 1 through 10 in alternating turns. Enter an 
 
 ## Known Limitations
 
-- The original winner-selection branches in `score.asm` are reversed relative to the stated lowest-score-wins rule. The scores are calculated separately, but the winner label needs correction.
 - The computer chooses random available positions rather than using a strategic search algorithm.
 
 ## Author
